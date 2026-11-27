@@ -287,14 +287,6 @@ Potential extensions to this project include:
 - Saving and loading the fitted pipeline using Joblib.
 - Deploying the trained pipeline through a Streamlit application.
 
-## Author
-
-**Mani Ratan**
-
-- GitHub: [@mani787060](https://github.com/mani787060)
-- LinkedIn: [Mani Ratan](https://linkedin.com/in/mani-ratan-159963289)
-- Kaggle: [mani787060](https://www.kaggle.com/mani787060)
-
 ---
 
 **Learning Focus:** Building clean, reusable, and reliable Machine Learning workflows using Scikit-Learn Pipelines.
